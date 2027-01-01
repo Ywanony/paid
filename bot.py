@@ -26,7 +26,7 @@ from motor.motor_asyncio import AsyncIOMotorClient
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8867816086:AAFng0UCf2ZyzBT8XvH5EVrQHn0b-JmPBH4").strip()
 ADMIN_IDS = [8863002910, 8459158216]
 SUPPORT_USERNAME = "VlPSuppot"
 PUBLIC_DEMO_CHANNEL_LINK = "https://t.me/AII_Videos_groupz"
