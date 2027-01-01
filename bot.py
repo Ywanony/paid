@@ -26,13 +26,13 @@ from motor.motor_asyncio import AsyncIOMotorClient
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8867816086:AAFng0UCf2ZyzBT8XvH5EVrQHn0b-JmPBH4").strip()
-ADMIN_IDS = [8863002910, 8459158216]
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8660856447:AAGL2THbh92M0ihJwccducu5SyYCagl7ZeQ").strip()
+ADMIN_IDS = [7538752811, 8459158216]
 SUPPORT_USERNAME = "VlPSuppot"
 PUBLIC_DEMO_CHANNEL_LINK = "https://t.me/AII_Videos_groupz"
 HOW_TO_BUY_LINK = "https://t.me/how_to_buy_videos"
 
-MONGO_URI = os.getenv("MONGO_URI", "").strip()
+MONGO_URI = os.getenv("MONGO_URI", "mongodb+srv://tryshyamsundar_db_user:tryshyamsundar_db_user@cluster0.o42aqr5.mongodb.net/?appName=Cluster0").strip()
 DB_NAME = os.getenv("DB_NAME", "telegram_bot_db")
 
 mongo_client = AsyncIOMotorClient(MONGO_URI) if MONGO_URI else None
